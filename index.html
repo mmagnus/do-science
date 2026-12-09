@@ -167,7 +167,7 @@ html{scroll-behavior:smooth}
     <p class="ticket">lecture <span class="dim">→</span> career advice <span class="dim">→</span> coffee / beer with the speaker <span class="dim">→</span> SCIENCE!</p>
     <div class="facts">
       <span class="fact"><b>3 Nobel laureates</b> hosted</span>
-      <span class="fact"><b>41 meetings</b> in the archive</span>
+      <span class="fact"><b>42 meetings</b> in the archive</span>
       <span class="fact"><b>Run by</b> PhD students and postdocs</span>
     </div>
     <figure class="banner"><img src="assets/banner.webp" width="1773" height="656" alt="Three chimpanzees on green grass under a blue sky, with the Palace of Culture and Science in the background: one covers its eyes and wears a conference badge, one cups its ear, one holds a yellow microscope."></figure>
@@ -370,7 +370,8 @@ const TALKS = [
   {d:"2020-10-30", n:"", who:"Lars Juhl Jensen", aff:"", title:"Specialization? Big dirty data.", kind:"Lecture", online:true},
   {d:"2020-11-22", n:"", who:"Eugene V. Koonin", aff:"", title:"Trying to understand evolution through the lens of genomics", kind:"Lecture", online:true},
   {d:"2021-01-22", n:"", who:"Melissa Moore", aff:"Chief Scientific Officer, Moderna", title:"mRNA as Medicine", kind:"Lecture", online:true},
-  {d:"2022-10-25", n:"", who:"Krzysztof Fidelis", aff:"Protein Structure Prediction Center (CASP), UC Davis", title:"Protein structure prediction in CASP: From homology modeling to solving the protein folding problem; prospects for the future.", kind:"Lecture"}
+  {d:"2022-10-25", n:"", who:"Krzysztof Fidelis", aff:"Protein Structure Prediction Center (CASP), UC Davis", title:"Protein structure prediction in CASP: From homology modeling to solving the protein folding problem; prospects for the future.", kind:"Lecture"},
+  {d:"2026-11-05", n:"", who:"Wojtek Galej", aff:"IIMCB, Warsaw · CeNT, room 00.187", title:"The Significant Other: Structural Studies of the Spliceosome’s Long-Separated Twin", kind:"Lecture"}
 ];
 const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const fmt = t => { if(!t.d) return "date n/a"; const [y,m,d]=t.d.split("-"); const s = +d+" "+MON[+m-1]; return (t.end ? s+" – "+t.end : s)+" "+y; };
