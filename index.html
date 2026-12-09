@@ -141,7 +141,7 @@ section{padding-block:48px;border-top:1px solid var(--line);display:grid;gap:24p
 footer{border-top:4px solid var(--yellow);padding-block:28px 0;color:var(--muted);font-size:.88rem;display:grid;gap:6px}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero h1 .bang{transform:none}}
-.hero{text-align:center}.hero .hero-top{justify-content:center}.hero .lede{margin-inline:auto}.hero .ticket{justify-self:center}.hero .facts{justify-content:center}.hero .eyebrow{justify-self:center}
+.hero{text-align:center}.hero .hero-top{justify-content:center}.hero .lede{margin-inline:auto}.hero .ticket{justify-self:center}.hero .facts{justify-content:center}.hero .eyebrow{justify-self:center}.hero .next{text-align:left;margin-top:6px}
 @media (max-width:620px){.hero .ticket{white-space:normal;overflow:visible;text-align:center}}
 </style>
 </head>
@@ -171,6 +171,18 @@ html{scroll-behavior:smooth}
       <span class="fact"><b>Run by</b> PhD students and postdocs</span>
     </div>
     <figure class="banner"><img src="assets/banner.webp" width="1773" height="656" alt="Three chimpanzees on green grass under a blue sky, with the Palace of Culture and Science in the background: one covers its eyes and wears a conference badge, one cups its ear, one holds a yellow microscope."></figure>
+    <div class="next feature">
+      <img class="pic" src="assets/wlodarski.webp" alt="Tomek Włodarski" width="269" height="301" loading="lazy">
+      <div class="body">
+        <p class="eyebrow">Next lecture</p>
+        <p class="date">Thu 17 December 2026, 18:00</p>
+        <p><b>Tomek Włodarski</b> (Institute of Biochemistry and Biophysics PAS) is a computational biophysicist who studies how proteins fold in the cellular environment while they are still being synthesized on the ribosome. He did his PhD at the University of Warsaw and then spent a decade in the UK as an EMBO Long-Term Fellow and postdoc at University College London and the University of Cambridge. In 2023 he returned to Warsaw with a POLONEZ BIS grant from the National Science Centre (NCN) and is now a Research Fellow at the Institute of Biochemistry and Biophysics PAS. There he continues to study co-translational protein folding using molecular dynamics simulations guided by experimental data from cryo-EM and NMR. He also uses structural bioinformatics to map ribosome heterogeneity and its effect on protein folding.</p>
+        <p><b>18:00</b> Lecture: <q>Not all ribosomes are equal: computational microscopy of protein folding in the cell</q>. CeNT, Banacha 2C, room 00.187. Enter CeNT, walk into the main hall with the trees and turn right; the room is on the ground floor.<br>
+        <b>19:00</b> Discussion and career advice<br>
+        <b>20:00</b> Drinks and chat at Jeleń na Rykowisku, Grójecka 118</p>
+        <p><a class="btn" href="https://forms.gle/DcBHLf39ymTcvY917" target="_blank" rel="noopener">Register for the 17 December lecture →</a></p>
+      </div>
+    </div>
   </header>
 
   <section id="about" aria-labelledby="about-h">
@@ -218,17 +230,34 @@ html{scroll-behavior:smooth}
         <div class="addr"><code>m.magnus@cent.uw.edu.pl</code><button class="copy" type="button" data-copy="m.magnus@cent.uw.edu.pl">Copy</button></div>
       </div>
     </div>
+  </section>
 
-    <div class="next feature">
-      <img class="pic" src="assets/galej.webp" alt="Wojtek Galej" width="269" height="303" loading="lazy">
-      <div class="body">
-        <p class="eyebrow">Next lecture</p>
-        <p class="date">Thu 5 November 2026, 18:00</p>
-        <p><b>Wojtek Galej</b> (IIMCB) is a structural biologist who studies RNA–protein complexes and RNA splicing. After 17 years of research abroad, and as an ERC Consolidator Grant recipient, he is returning to Warsaw to lead the new Laboratory of RNA Splicing at IIMCB, supported by the NAWA Polish Returns programme. There he will develop cryo-electron tomography (cryo-ET) to see molecular machines inside cells, with IIMCB the first centre in Poland to bring this method in.</p>
-        <p><b>18:00</b> Lecture: <q>The Significant Other: Structural Studies of the Spliceosome’s Long-Separated Twin</q>. CeNT, Banacha 2C, room 00.187. Enter CeNT, walk into the main hall with the trees and turn right; the room is on the ground floor.<br>
-        <b>19:00</b> Discussion and career advice<br>
-        <b>20:00</b> Drinks and chat at Jeleń na Rykowisku, Grójecka 118</p>
-        <p><a class="btn" href="https://forms.gle/DcBHLf39ymTcvY917" target="_blank" rel="noopener">Register for the 5 November lecture →</a></p>
+  <section id="scievents" aria-labelledby="sci-h">
+    <p class="eyebrow">SciEvents</p>
+    <h2 id="sci-h">Bioscience in Warsaw, in one calendar</h2>
+    <p class="note">SciEvents is a community-driven, shared calendar of scientific events in bioscience organized in Warsaw. Read the <a href="https://docs.google.com/document/d/1UIlX3ul_2_SkJtBN_lrSBsUPTRVv33S3WiAkpPy4eIs/edit#heading=h.li9a2zlfa6c8" target="_blank" rel="noopener">FAQ</a> about the project. Want to add your event, or join the team adding events of others? Go to the <a href="https://docs.google.com/spreadsheets/d/13igbxsGVSmN2QcWsNDHlQ25nW_anTNEVjlDpxWinTSI/edit#gid=0" target="_blank" rel="noopener">volunteers sheet</a> or e-mail <a href="mailto:doscience.iimcb@gmail.com">doscience.iimcb@gmail.com</a>.</p>
+    <div class="calendar">
+      <iframe src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23FFFFFF&amp;src=doscience.iimcb%40gmail.com&amp;color=%23BE6D00&amp;ctz=Europe%2FWarsaw" title="SciEvents calendar, Warsaw" loading="lazy"></iframe>
+    </div>
+    <div class="channels">
+      <div class="ch">
+        <span class="role">One e-mail per week</span>
+        <h3>Weekly digest</h3>
+        <p class="note">To get a list of events once a week, subscribe to the <a href="https://groups.google.com/forum/#!forum/do-science-scievents" target="_blank" rel="noopener">Google Group</a> by sending an empty email to this address.</p>
+        <div class="addr"><code>do-science-scievents+subscribe@googlegroups.com</code><button class="copy" type="button" data-copy="do-science-scievents+subscribe@googlegroups.com">Copy</button></div>
+        <p class="note">To unsubscribe, send an email to <a href="mailto:do-science-scievents+unsubscribe@googlegroups.com">do-science-scievents+unsubscribe@googlegroups.com</a>.</p>
+      </div>
+      <div class="ch">
+        <span class="role">Add an event</span>
+        <h3>SciEvents inbox</h3>
+        <p class="note">Send the title, date, time, place and a link. We add it to the shared calendar.</p>
+        <div class="addr"><code>doscience.iimcb@gmail.com</code><button class="copy" type="button" data-copy="doscience.iimcb@gmail.com">Copy</button></div>
+      </div>
+      <div class="ch">
+        <span class="role">Calendar and news</span>
+        <h3>iCal and Facebook</h3>
+        <p class="note">Add the calendar to Outlook, Apple Calendar or Google Calendar with the iCal feed. Announcements go out on Facebook and Instagram.</p>
+        <p><a href="https://calendar.google.com/calendar/ical/doscience.iimcb%40gmail.com/public/basic.ics" target="_blank" rel="noopener">iCal feed</a><br><a href="https://www.facebook.com/DoScience" target="_blank" rel="noopener">facebook.com/DoScience</a><br><a href="https://www.instagram.com/dosciencewarsaw/" target="_blank" rel="noopener">Instagram @dosciencewarsaw</a></p>
       </div>
     </div>
   </section>
@@ -268,36 +297,6 @@ html{scroll-behavior:smooth}
       <input id="q" type="search" placeholder="Search speaker, institute, topic" autocomplete="off">
     </div>
     <div id="years" class="years" aria-live="polite"></div>
-  </section>
-
-  <section id="scievents" aria-labelledby="sci-h">
-    <p class="eyebrow">SciEvents</p>
-    <h2 id="sci-h">Bioscience in Warsaw, in one calendar</h2>
-    <p class="note">SciEvents is a community-driven, shared calendar of scientific events in bioscience organized in Warsaw. Read the <a href="https://docs.google.com/document/d/1UIlX3ul_2_SkJtBN_lrSBsUPTRVv33S3WiAkpPy4eIs/edit#heading=h.li9a2zlfa6c8" target="_blank" rel="noopener">FAQ</a> about the project. Want to add your event, or join the team adding events of others? Go to the <a href="https://docs.google.com/spreadsheets/d/13igbxsGVSmN2QcWsNDHlQ25nW_anTNEVjlDpxWinTSI/edit#gid=0" target="_blank" rel="noopener">volunteers sheet</a> or e-mail <a href="mailto:doscience.iimcb@gmail.com">doscience.iimcb@gmail.com</a>.</p>
-    <div class="calendar">
-      <iframe src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23FFFFFF&amp;src=doscience.iimcb%40gmail.com&amp;color=%23BE6D00&amp;ctz=Europe%2FWarsaw" title="SciEvents calendar, Warsaw" loading="lazy"></iframe>
-    </div>
-    <div class="channels">
-      <div class="ch">
-        <span class="role">One e-mail per week</span>
-        <h3>Weekly digest</h3>
-        <p class="note">To get a list of events once a week, subscribe to the <a href="https://groups.google.com/forum/#!forum/do-science-scievents" target="_blank" rel="noopener">Google Group</a> by sending an empty email to this address.</p>
-        <div class="addr"><code>do-science-scievents+subscribe@googlegroups.com</code><button class="copy" type="button" data-copy="do-science-scievents+subscribe@googlegroups.com">Copy</button></div>
-        <p class="note">To unsubscribe, send an email to <a href="mailto:do-science-scievents+unsubscribe@googlegroups.com">do-science-scievents+unsubscribe@googlegroups.com</a>.</p>
-      </div>
-      <div class="ch">
-        <span class="role">Add an event</span>
-        <h3>SciEvents inbox</h3>
-        <p class="note">Send the title, date, time, place and a link. We add it to the shared calendar.</p>
-        <div class="addr"><code>doscience.iimcb@gmail.com</code><button class="copy" type="button" data-copy="doscience.iimcb@gmail.com">Copy</button></div>
-      </div>
-      <div class="ch">
-        <span class="role">Calendar and news</span>
-        <h3>iCal and Facebook</h3>
-        <p class="note">Add the calendar to Outlook, Apple Calendar or Google Calendar with the iCal feed. Announcements go out on Facebook and Instagram.</p>
-        <p><a href="https://calendar.google.com/calendar/ical/doscience.iimcb%40gmail.com/public/basic.ics" target="_blank" rel="noopener">iCal feed</a><br><a href="https://www.facebook.com/DoScience" target="_blank" rel="noopener">facebook.com/DoScience</a><br><a href="https://www.instagram.com/dosciencewarsaw/" target="_blank" rel="noopener">Instagram @dosciencewarsaw</a></p>
-      </div>
-    </div>
   </section>
 
   <section id="team" aria-labelledby="team-h">
